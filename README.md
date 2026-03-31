@@ -2,7 +2,7 @@
 
 **Data Scientist · ML & LLM Systems · Production AI**
 
-3+ years of hands-on ML experience backed by 13 years of engineering depth — bringing production instincts most pure-DS profiles lack.
+3+ years of hands-on ML experience backed by 10 years of engineering depth — bringing production instincts most pure-DS profiles lack.
 
 At **Scribd**, delivered **70% F1 across 500K documents**, **15K predictions/day at <120ms**, and **40% reduction in manual review** via LLM automation. Currently freelancing on healthcare NLP and e-commerce ML pipelines.
 
